@@ -1,1 +1,1 @@
-[Home](https://github.com/sachaamm/jqueryDateTimeBooker/wiki)
+[Back to wiki index](https://github.com/sachaamm/jqueryDateTimeBooker/wiki)
